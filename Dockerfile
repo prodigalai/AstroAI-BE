@@ -15,8 +15,8 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Pre-download the whisper model to save time and bandwidth at runtime
-# We'll use 'base' as requested, but you can change to 'tiny' for faster startup
-RUN python -c "import whisper; whisper.load_model('base')"
+# Defaults to 'tiny' for free tier compatibility
+RUN python -c "import whisper; whisper.load_model('tiny')"
 
 # Copy the rest of the application
 COPY . .

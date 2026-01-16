@@ -1,6 +1,8 @@
+import os
 import whisper
 
-model = whisper.load_model("base")  # tiny / base / small
+model_name = os.environ.get("WHISPER_MODEL", "tiny")
+model = whisper.load_model(model_name)  # tiny / base / small
 
 def transcribe_audio(path: str):
     result = model.transcribe(

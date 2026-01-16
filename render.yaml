@@ -2,8 +2,10 @@ services:
   - type: web
     name: astorai-backend
     env: docker
-    plan: starter # Whisper needs at least 2GB RAM (Starter plan)
-    region: singapore # Near India for low latency
+    plan: free
+    region: singapore
     envVars:
       - key: PORT
         value: 8000
+      - key: WHISPER_MODEL
+        value: tiny
