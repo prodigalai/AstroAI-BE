@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+google_credentials.json
+*.json
+!requirements.txt
+!package.json
+!render.yaml
+*.mp3
+*.m4a
+*.wav
+*.log
+.DS_Store
